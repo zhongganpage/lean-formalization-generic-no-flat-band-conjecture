@@ -1,0 +1,17 @@
+Generic absence of flat bands
+
+Lean 4.34.0-rc2 (6a10ac8c22beadecabdbb0919c2b50214762f91d)
+mathlib 661ab0bdd38137bee88d60f44a8dd9ff1978a9c9
+
+Lake default target FlatBands: build succeeded.
+Independent clean elaboration: 39 project modules and the audit passed.
+All 29 original FlatBands/*.lean files match the supplied sources byte-for-byte.
+
+Output of lake env lean Audit.lean
+
+'FlatBands.TorusFibre.oneEntry_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBands.TorusFibre.identity_perturbation_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBands.TorusFibre.generic_noFlat_Linfty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBands.TorusFibre.generic_noFlat_Linfty_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBands.TorusFibre.generic_noFlat_Cm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBands.TorusFibre.generic_noFlat_Cm_box' depends on axioms: [propext, Classical.choice, Quot.sound]
