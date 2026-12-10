@@ -1,0 +1,2 @@
+'PeriodicAcoustic.Class63.Dyadic208.chunkProbe_active_cache' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicAcoustic.Class63.Dyadic208.chunkProbe_exact_replay' depends on axioms: [propext, Classical.choice, Quot.sound]

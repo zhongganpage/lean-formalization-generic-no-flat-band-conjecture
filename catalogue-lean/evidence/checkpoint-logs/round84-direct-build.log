@@ -1,0 +1,544 @@
+Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)
+Initial compilation and cache fill
+Dependency closures [('PeriodicAcoustic.ResidualSemialgebraic', 52), ('PeriodicAcoustic.ResidualOperatorWindow', 2), ('PeriodicAcoustic.Class37ClosedSlopeFourier', 111), ('PeriodicAcoustic.Class97FriedlanderGraph', 33), ('PeriodicAcoustic.Class201PanelCollision', 6), ('PeriodicAcoustic.Class201LiteralPassiveProfile', 2), ('PeriodicAcoustic.R030PauliFrames', 2), ('PeriodicAcoustic.R030WeightedAdjoint', 1), ('PeriodicAcoustic', 2484)]
+Compiled or current 20/2693; last PeriodicAcoustic.FieldMultiplier
+Compiled or current 40/2693; last PeriodicAcoustic.GenericAnchor
+Compiled or current 60/2693; last PeriodicAcoustic.ThomasDiagonal
+Compiled or current 80/2693; last PeriodicAcoustic.UniformCollisionCounting
+Compiled or current 87/2693; last PeriodicAcoustic.Class201LiteralPassiveProfile
+Compiled or current 94/2693; last PeriodicAcoustic.R030PauliFrames
+Compiled or current 100/2693; last PeriodicAcoustic.FiniteFibreEnergies
+Compiled or current 120/2693; last PeriodicAcoustic.Class21GaugeHop
+Compiled or current 133/2693; last PeriodicAcoustic.R030WeightedAdjoint
+Compiled or current 140/2693; last PeriodicAcoustic.Class41VariationalCount
+Compiled or current 148/2693; last PeriodicAcoustic.ResidualSemialgebraic
+Compiled or current 155/2693; last PeriodicAcoustic.ResidualOperatorWindow
+Compiled or current 160/2693; last PeriodicAcoustic.Class70OpticalStripPrimitive
+Compiled or current 180/2693; last PeriodicAcoustic.Class20FiniteShiftAlgebra
+Compiled or current 200/2693; last PeriodicAcoustic.TransverseShear
+Compiled or current 220/2693; last PeriodicAcoustic.PassiveRankOneThomas
+Compiled or current 240/2693; last PeriodicAcoustic.AffineGraphEigenvectors
+Compiled or current 256/2693; last PeriodicAcoustic.Class201PanelCollision
+Compiled or current 260/2693; last PeriodicAcoustic.PositiveIncrementCollision
+Compiled or current 280/2693; last PeriodicAcoustic.Class69Monodromy
+Compiled or current 300/2693; last PeriodicAcoustic.PeriodicShearProfile
+Compiled or current 320/2693; last PeriodicAcoustic.Class52WindowTable
+Compiled or current 322/2693; last PeriodicAcoustic.Class97FriedlanderGraph
+Compiled or current 340/2693; last PeriodicAcoustic.RationalResidual
+Compiled or current 360/2693; last PeriodicAcoustic.ComplexSchurResidual
+Compiled or current 362/2693; last PeriodicAcoustic.Class37ClosedSlopeFourier
+Compiled or current 380/2693; last PeriodicAcoustic.BoundaryBilateralTails
+Compiled or current 400/2693; last PeriodicAcoustic.Class20AxialLeftSymbol
+Compiled or current 420/2693; last PeriodicAcoustic.Class20PeriodicRiccatiGauge
+Compiled or current 440/2693; last PeriodicAcoustic.Class20TiltThresholdSummability
+Compiled or current 460/2693; last PeriodicAcoustic.Class24DyadicCutoffChoice
+Compiled or current 480/2693; last PeriodicAcoustic.Class37LayeredChannelWidth
+Compiled or current 500/2693; last PeriodicAcoustic.Class41SemiclassicalCount
+Compiled or current 520/2693; last PeriodicAcoustic.Class38DegreeTwoBudget
+Compiled or current 540/2693; last PeriodicAcoustic.Class37FiniteOuterEstimate
+Compiled or current 560/2693; last PeriodicAcoustic.Class71WeightedKernelBound
+Compiled or current 580/2693; last PeriodicAcoustic.Class37SmoothExteriorEstimate
+Compiled or current 600/2693; last PeriodicAcoustic.Class47SchurSectorTransport
+Compiled or current 620/2693; last PeriodicAcoustic.Class56RetainedPencil
+Compiled or current 640/2693; last PeriodicAcoustic.Class59ReflectedPairSchur
+Compiled or current 660/2693; last PeriodicAcoustic.Class59PhysicalGapAssembly
+OUTPUT PeriodicAcoustic.Class62PreliminaryStoredWitness: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryStoredWitness.log
+Compiled or current 680/2693; last PeriodicAcoustic.Class69ComplexCoordinatePullback
+Compiled or current 700/2693; last PeriodicAcoustic.Class65SecondJacobiForm
+Compiled or current 720/2693; last PeriodicAcoustic.Class70LayeredShearBudget
+Compiled or current 740/2693; last PeriodicAcoustic.ComplexSchurCompleteness
+Compiled or current 760/2693; last PeriodicAcoustic.Class52HermitianPivotFin
+Compiled or current 780/2693; last PeriodicAcoustic.Class63KernelReplayChunks208
+OUTPUT PeriodicAcoustic.EtaBalancedRayReduction: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.EtaBalancedRayReduction.log
+Compiled or current 800/2693; last PeriodicAcoustic.Class62DetuningTail
+Compiled or current 820/2693; last PeriodicAcoustic.Class63IndependentPivotPrefix208
+OUTPUT PeriodicAcoustic.EtaAngularCorner: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.EtaAngularCorner.log
+Compiled or current 840/2693; last PeriodicAcoustic.R053WeakDistributionPairing
+Compiled or current 860/2693; last PeriodicAcoustic.R149ProjectiveSampling
+Compiled or current 880/2693; last PeriodicAcoustic.RationalGramCode
+Compiled or current 900/2693; last PeriodicAcoustic.SeparatedAnchor
+Compiled or current 920/2693; last PeriodicAcoustic.Class178FiniteLowMode
+Compiled or current 940/2693; last PeriodicAcoustic.WeightedComplexSchurInterval
+Compiled or current 960/2693; last PeriodicAcoustic.Class24NormalizedShiftDivisor
+Compiled or current 980/2693; last PeriodicAcoustic.Class49Transverse
+OUTPUT PeriodicAcoustic.Class62WitnessExactMinima: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62WitnessExactMinima.log
+Compiled or current 1000/2693; last PeriodicAcoustic.Class50AxialParityGraph
+Compiled or current 1020/2693; last PeriodicAcoustic.Class52IntervalPanels
+OUTPUT PeriodicAcoustic.Class49Resistance: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class49Resistance.log
+Compiled or current 1040/2693; last PeriodicAcoustic.MassWeightedRawAffine
+Compiled or current 1060/2693; last PeriodicAcoustic.Class51OddTrial
+Compiled or current 1080/2693; last PeriodicAcoustic.Class52WindowAssembly
+Compiled or current 1100/2693; last PeriodicAcoustic.Class62HorizontalForce
+Compiled or current 1120/2693; last PeriodicAcoustic.Class65LowCrossingBound
+Compiled or current 1140/2693; last PeriodicAcoustic.Class62RowLocalArithmetic
+OUTPUT PeriodicAcoustic.Class62PreliminaryLocalRows: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLocalRows.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryRowProbe: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryRowProbe.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows128To141: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows128To141.log
+Compiled or current 1160/2693; last PeriodicAcoustic.Class62PreliminaryLiteralRows128To141
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows193To206: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows193To206.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows257To270: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows257To270.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows331To344: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows331To344.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows396To409: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows396To409.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows460To473: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows460To473.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows598To611: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows598To611.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows64To77: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows64To77.log
+Compiled or current 1180/2693; last PeriodicAcoustic.Class52WindowCardinality
+OUTPUT PeriodicAcoustic.Class62LiteralRows115To123: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows115To123.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows105To114: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows105To114.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows128To137: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows128To137.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows12To21: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows12To21.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows138To147: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows138To147.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows148To157: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows148To157.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows158To167: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows158To167.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows178To186: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows178To186.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows191To200: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows191To200.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows168To177: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows168To177.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows22To31: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows22To31.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows201To210: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows201To210.log
+Compiled or current 1200/2693; last PeriodicAcoustic.Class62LiteralRows201To210
+OUTPUT PeriodicAcoustic.Class62LiteralRows211To220: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows211To220.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows221To230: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows221To230.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows231To240: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows231To240.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows254To263: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows254To263.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows241To249: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows241To249.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows294To296: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows294To296.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows264To273: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows264To273.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows274To283: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows274To283.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows297To301: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows297To301.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows2To11: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows2To11.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows284To293: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows284To293.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows302To306: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows302To306.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows307To312: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows307To312.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows317To326: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows317To326.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows32To41: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows32To41.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows327To336: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows327To336.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows337To345: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows337To345.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows375To375: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows375To375.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows365To374: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows365To374.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows357To363: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows357To363.log
+Compiled or current 1220/2693; last PeriodicAcoustic.Class62LiteralRows357To363
+OUTPUT PeriodicAcoustic.Class62LiteralRows347To356: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows347To356.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows380To389: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows380To389.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows390To399: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows390To399.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows42To51: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows42To51.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows400To409: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows400To409.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows410To419: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows410To419.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows420To429: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows420To429.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows430To438: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows430To438.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows443To452: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows443To452.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows453To462: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows453To462.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows493To501: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows493To501.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows463To472: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows463To472.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows506To515: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows506To515.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows473To482: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows473To482.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows483To492: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows483To492.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows516To525: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows516To525.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows52To60: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows52To60.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows526To535: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows526To535.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows536To545: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows536To545.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows546To555: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows546To555.log
+Compiled or current 1240/2693; last PeriodicAcoustic.Class62LiteralRows546To555
+OUTPUT PeriodicAcoustic.Class62LiteralRows556To564: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows556To564.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows569To578: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows569To578.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows579To588: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows579To588.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows589To598: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows589To598.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows599To608: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows599To608.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows619To627: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows619To627.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows609To618: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows609To618.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows65To74: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows65To74.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows75To84: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows75To84.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial0: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial0.log
+OUTPUT PeriodicAcoustic.Class62SplitCapProbe: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62SplitCapProbe.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows85To94: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows85To94.log
+OUTPUT PeriodicAcoustic.Class62LiteralRows95To104: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62LiteralRows95To104.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial2: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial2.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial3: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial3.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial4: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial4.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial5: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial5.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial1: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial1.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial6: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial6.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial7: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial7.log
+Compiled or current 1260/2693; last PeriodicAcoustic.Class62VerifiedAxial7
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial8: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial8.log
+OUTPUT PeriodicAcoustic.Class62VerifiedAxial9: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedAxial9.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows118To127: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows118To127.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows13To22: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows13To22.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows142To151: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows142To151.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows108To117: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows108To117.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows152To162: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows152To162.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows183To192: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows183To192.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows163To172: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows163To172.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows173To182: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows173To182.log
+Compiled or current 1280/2693; last PeriodicAcoustic.Class62PreliminaryLiteralRows173To182
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows207To216: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows207To216.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows217To226: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows217To226.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows227To236: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows227To236.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows23To32: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows23To32.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows237To246: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows237To246.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows247To256: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows247To256.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows271To280: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows271To280.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows281To290: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows281To290.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows321To330: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows321To330.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows291To300: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows291To300.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows33To42: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows33To42.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows301To310: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows301To310.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows311To320: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows311To320.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows345To354: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows345To354.log
+Compiled or current 1300/2693; last PeriodicAcoustic.Class62PreliminaryLiteralRows345To354
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows3To12: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows3To12.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows386To395: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows386To395.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows355To364: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows355To364.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows365To375: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows365To375.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows410To419: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows410To419.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows376To385: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows376To385.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows420To429: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows420To429.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows43To53: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows43To53.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows474To483: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows474To483.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows430To439: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows430To439.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows450To459: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows450To459.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows440To449: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows440To449.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows484To493: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows484To493.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows494To503: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows494To503.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows524To533: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows524To533.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows538To547: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows538To547.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows504To513: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows504To513.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows514To523: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows514To523.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows54To63: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows54To63.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows548To557: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows548To557.log
+Compiled or current 1320/2693; last PeriodicAcoustic.Class62PreliminaryLiteralRows548To557
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows558To567: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows558To567.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows588To597: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows588To597.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows568To577: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows568To577.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows578To587: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows578To587.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows612To621: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows612To621.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows622To631: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows622To631.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows662To667: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows662To667.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows632To641: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows632To641.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows642To651: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows642To651.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows652To661: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows652To661.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows78To87: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows78To87.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial0: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial0.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial2: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial2.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial3: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial3.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial4: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial4.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial5: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial5.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows88To97: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows88To97.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryLiteralRows98To107: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryLiteralRows98To107.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial6: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial6.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial7: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial7.log
+Compiled or current 1340/2693; last PeriodicAcoustic.Class62PreliminaryVerifiedAxial7
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial9: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial9.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial8: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial8.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedAxial1: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedAxial1.log
+Compiled or current 1360/2693; last PeriodicAcoustic.Class70StretchedPrincipalNorm
+OUTPUT PeriodicAcoustic.Class62PreliminaryProjection: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryProjection.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryProgramFold: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryProgramFold.log
+Compiled or current 1380/2693; last PeriodicAcoustic.GeneralAxialResistance
+Compiled or current 1400/2693; last PeriodicAcoustic.FiniteFourierConjugation
+Compiled or current 1420/2693; last PeriodicAcoustic.UniformMeasurableAxialCounting
+Compiled or current 1440/2693; last PeriodicAcoustic.Class66LiteralGaugeInput
+Compiled or current 1460/2693; last PeriodicAcoustic.MassWeightedPassingTrials
+Compiled or current 1480/2693; last PeriodicAcoustic.Class44TotalRankCount
+OUTPUT PeriodicAcoustic.R054Rigidity: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.R054Rigidity.log
+Compiled or current 1500/2693; last PeriodicAcoustic.R068JointSpectralLabel
+Compiled or current 1520/2693; last PeriodicAcoustic.R136NoInterior
+OUTPUT PeriodicAcoustic.R094Connection: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.R094Connection.log
+Compiled or current 1540/2693; last PeriodicAcoustic.GaussianGramCompleteness
+Compiled or current 1560/2693; last PeriodicAcoustic.Class39OpticalCoordinate
+Compiled or current 1580/2693; last PeriodicAcoustic.Class44FirstTransverseOptical
+Compiled or current 1600/2693; last PeriodicAcoustic.Class36ZeroAxialSchur
+Compiled or current 1620/2693; last PeriodicAcoustic.FiniteRealFourierAxialApproximation
+Compiled or current 1640/2693; last PeriodicAcoustic.ReflectionBoundaryModel
+OUTPUT PeriodicAcoustic.Remark106NormalBloch: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Remark106NormalBloch.log
+Compiled or current 1660/2693; last PeriodicAcoustic.ResultantNearRoots
+Compiled or current 1680/2693; last PeriodicAcoustic.EtaSchurRectangles
+Compiled or current 1700/2693; last PeriodicAcoustic.Class38AxialRowShellTail
+Compiled or current 1720/2693; last PeriodicAcoustic.Class39ReferencePhysical
+Compiled or current 1740/2693; last PeriodicAcoustic.Class56ShellContacts
+Compiled or current 1760/2693; last PeriodicAcoustic.Class227WeakTurningWell
+Compiled or current 1780/2693; last PeriodicAcoustic.Class38DegreeTwoOuterReference
+Compiled or current 1800/2693; last PeriodicAcoustic.Class41LayeredCrossing
+Compiled or current 1820/2693; last PeriodicAcoustic.Class41HighEnergyPhaseSelection
+Compiled or current 1840/2693; last PeriodicAcoustic.Class41LayeredPerturbation
+Compiled or current 1860/2693; last PeriodicAcoustic.Class42LayeredSlowHighEnergy
+Compiled or current 1880/2693; last PeriodicAcoustic.Class46HighTransverseRate
+Compiled or current 1900/2693; last PeriodicAcoustic.Class48PhysicalCertificate
+Compiled or current 1920/2693; last PeriodicAcoustic.Class49RawSignPhysical
+Compiled or current 1940/2693; last PeriodicAcoustic.Class53GraphInertiaAtEnergy
+Compiled or current 1960/2693; last PeriodicAcoustic.Class53WindowExclusion
+Compiled or current 1980/2693; last PeriodicAcoustic.Class60FourierMassBound
+Compiled or current 2000/2693; last PeriodicAcoustic.Class66MatchedLocalization
+Compiled or current 2020/2693; last PeriodicAcoustic.Class60SignedFiniteLimit
+Compiled or current 2040/2693; last PeriodicAcoustic.Class63PreconditionedSection
+OUTPUT PeriodicAcoustic.Class62VerifiedEndpoint: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62VerifiedEndpoint.log
+Compiled or current 2060/2693; last PeriodicAcoustic.Class66CoefficientCloseness
+Compiled or current 2080/2693; last PeriodicAcoustic.Class63CorePreconditioning
+Compiled or current 2100/2693; last PeriodicAcoustic.Class71OpticalSliceCoefficients
+Compiled or current 2120/2693; last PeriodicAcoustic.Class63FiniteLiftCopies
+Compiled or current 2140/2693; last PeriodicAcoustic.Class63LiteralSectionLimit
+Compiled or current 2160/2693; last PeriodicAcoustic.Class65GlobalPhysicalLaurent
+Compiled or current 2180/2693; last PeriodicAcoustic.Class66ReferenceHighEnergy
+Compiled or current 2200/2693; last PeriodicAcoustic.Class69PhysicalRowPairing
+Compiled or current 2220/2693; last PeriodicAcoustic.Class69MassChartSlices
+Compiled or current 2240/2693; last PeriodicAcoustic.EtaExecutableAmplitude
+Compiled or current 2260/2693; last PeriodicAcoustic.Class71OpticalFibreMass
+Compiled or current 2280/2693; last PeriodicAcoustic.Class71OpticalNormCriterion
+Compiled or current 2300/2693; last PeriodicAcoustic.Class53OmittedWindowCertificates
+OUTPUT PeriodicAcoustic.Class62DisconnectedArcWindows: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62DisconnectedArcWindows.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryProgramResponse: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryProgramResponse.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryProgramLocal: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryProgramLocal.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryVerifiedEndpoint: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryVerifiedEndpoint.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientGeometry: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientGeometry.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientPlacementBounds: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientPlacementBounds.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientMatrix: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientMatrix.log
+Compiled or current 2320/2693; last PeriodicAcoustic.Class62PreliminaryAmbientMatrix
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientRows: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientRows.log
+FAILED PeriodicAcoustic.Class63PanelOneFirstFill: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class63PanelOneFirstFill.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientInterior: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientInterior.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientEdgeQuadratic: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientEdgeQuadratic.log
+FAILED PeriodicAcoustic.Class65SevenInteriorAxial4: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class65SevenInteriorAxial4.log
+Compiled or current 2340/2693; last PeriodicAcoustic.Class65SevenInteriorAxial9
+FAILED PeriodicAcoustic.Class65SixInteriorAxial5: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class65SixInteriorAxial5.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientTail: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientTail.log
+FAILED PeriodicAcoustic.Class63PanelOneEarlyPivot3: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class63PanelOneEarlyPivot3.log
+FAILED PeriodicAcoustic.Class63PanelOneEarlyPivot5: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class63PanelOneEarlyPivot5.log
+FAILED PeriodicAcoustic.Class63PanelOneEarlyPivot6: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class63PanelOneEarlyPivot6.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientGlobalCertificate: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientGlobalCertificate.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientPhysical: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientPhysical.log
+OUTPUT PeriodicAcoustic.Class71OpticalLocalizedProfile: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class71OpticalLocalizedProfile.log
+Compiled or current 2360/2693; last PeriodicAcoustic.Class63PanelOneEarlyPivot9
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientPhysicalWindows: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientPhysicalWindows.log
+OUTPUT PeriodicAcoustic.Class62PreliminaryAmbientPhysicalLiteral: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62PreliminaryAmbientPhysicalLiteral.log
+OUTPUT PeriodicAcoustic.Class62StrictRealCutoffs: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62StrictRealCutoffs.log
+OUTPUT PeriodicAcoustic.Class62ComplexInvertibility: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class62ComplexInvertibility.log
+Compiled or current 2380/2693; last PeriodicAcoustic.UniformApproximationAffineChecker
+Compiled or current 2400/2693; last PeriodicAcoustic.Class69VariationalModulus
+Compiled or current 2420/2693; last PeriodicAcoustic.TimeAveragedCurrentUniform
+Compiled or current 2440/2693; last PeriodicAcoustic.TwoStatePivot
+Compiled or current 2460/2693; last PeriodicAcoustic.EtaSchurRectangleExample
+Compiled or current 2480/2693; last PeriodicAcoustic.Class35HarmonicNoFlat
+Compiled or current 2500/2693; last PeriodicAcoustic.Class41FastOpticalProfiles
+Compiled or current 2520/2693; last PeriodicAcoustic.Class35ShortCellOmission
+Compiled or current 2540/2693; last PeriodicAcoustic.Class43FastAxialBounds
+Compiled or current 2560/2693; last PeriodicAcoustic.Class42WindingIndexTranslation
+Compiled or current 2580/2693; last PeriodicAcoustic.Class42LayeredSlowRowHighEnergy
+Compiled or current 2600/2693; last PeriodicAcoustic.Class35PlanarHarmonic
+Compiled or current 2620/2693; last PeriodicAcoustic.Class70FastFiniteFourier
+Compiled or current 2640/2693; last PeriodicAcoustic.UniformApproximationFourierTails
+Compiled or current 2660/2693; last PeriodicAcoustic.Class40ClosedSlopeNoFlat
+Build incomplete: 2676/2693 successful, 6 errors
+
+Serial certificate retries
+Dependency closures [('PeriodicAcoustic.Class63PanelOneFirstFill', 353), ('PeriodicAcoustic.Class65SevenInteriorAxial4', 247)]
+Compiled or current 20/600; last PeriodicAcoustic.Class52DyadicIntervals
+Compiled or current 40/600; last PeriodicAcoustic.AnalyticPhaseNull
+Compiled or current 60/600; last PeriodicAcoustic.ComplexPhysicalPersistence
+Compiled or current 80/600; last PeriodicAcoustic.FinitePhaseResultant
+Compiled or current 100/600; last PeriodicAcoustic.RationalWeightedGram
+Compiled or current 120/600; last PeriodicAcoustic.WeakModeTests
+Compiled or current 140/600; last PeriodicAcoustic.Class52WindowTable
+Compiled or current 160/600; last PeriodicAcoustic.PhysicalNullEnergy
+Compiled or current 180/600; last PeriodicAcoustic.ResolventSpectralAtom
+Compiled or current 200/600; last PeriodicAcoustic.Class53FiniteGraphCore
+Compiled or current 220/600; last PeriodicAcoustic.PassiveMeanPotential
+Compiled or current 240/600; last PeriodicAcoustic.Class43StationaryBottom
+Compiled or current 260/600; last PeriodicAcoustic.Class37ConstantTransverseGap
+Compiled or current 280/600; last PeriodicAcoustic.ScaledTestedNorms
+Compiled or current 300/600; last PeriodicAcoustic.WeightedComplexSchurInterval
+Compiled or current 320/600; last PeriodicAcoustic.WholeSpaceOperator
+Compiled or current 340/600; last PeriodicAcoustic.Class53MatrixGraphOperators
+Compiled or current 353/600; last PeriodicAcoustic.Class63PanelOneFirstFill
+Compiled or current 360/600; last PeriodicAcoustic.UniformAxialDrift
+Compiled or current 380/600; last PeriodicAcoustic.Class38OuterBridgeEquation
+Compiled or current 400/600; last PeriodicAcoustic.Class37ReciprocalPolynomial
+Compiled or current 420/600; last PeriodicAcoustic.Class38RootPhaseMargin
+Compiled or current 440/600; last PeriodicAcoustic.Class39ShellMatrixMultiplicity
+Compiled or current 460/600; last PeriodicAcoustic.Class59KernelResidual
+Compiled or current 480/600; last PeriodicAcoustic.Class65JacobiDiagonals
+Compiled or current 500/600; last PeriodicAcoustic.Class62SharpenedSupport
+Compiled or current 520/600; last PeriodicAcoustic.LocalSlopePropagation
+Compiled or current 540/600; last PeriodicAcoustic.UniformAxialPotentialDrift
+Compiled or current 560/600; last PeriodicAcoustic.Class59FiniteSignedIntegrals
+Compiled or current 580/600; last PeriodicAcoustic.Class65GlobalLowPairing
+Compiled or current 600/600; last PeriodicAcoustic.Class65SevenInteriorAxial4
+Dependency closures [('PeriodicAcoustic.Class65SixInteriorAxial5', 539), ('PeriodicAcoustic.Class63PanelOneEarlyPivot3', 69), ('PeriodicAcoustic.Class63PanelOneEarlyPivot5', 1), ('PeriodicAcoustic.Class63PanelOneEarlyPivot6', 1)]
+Compiled or current 20/610; last PeriodicAcoustic.AnalyticPersistence
+Compiled or current 40/610; last PeriodicAcoustic.SmoothFourierDecay
+Compiled or current 60/610; last PeriodicAcoustic.Class49AnalyticStrip
+Compiled or current 80/610; last PeriodicAcoustic.FiniteFibreEnergies
+Compiled or current 100/610; last PeriodicAcoustic.HolomorphicCurveClosure
+Compiled or current 120/610; last PeriodicAcoustic.Class56CutoffArithmetic
+Compiled or current 140/610; last PeriodicAcoustic.SelfAdjointFibre
+Compiled or current 160/610; last PeriodicAcoustic.Class59PhysicalGapAssembly
+Compiled or current 180/610; last PeriodicAcoustic.ResidualQuantitativeTruncation
+Compiled or current 200/610; last PeriodicAcoustic.AffineCollisionContinuation
+Compiled or current 220/610; last PeriodicAcoustic.PhysicalResolventClearance
+Compiled or current 240/610; last PeriodicAcoustic.PassiveSolenoidalSchurWindow
+Compiled or current 260/610; last PeriodicAcoustic.Class35Crossing
+Compiled or current 280/610; last PeriodicAcoustic.Class37AxialLagEnvelope
+Compiled or current 300/610; last PeriodicAcoustic.Class39ReferencePartition
+Compiled or current 320/610; last PeriodicAcoustic.Class59FiniteAxialReduction
+Compiled or current 340/610; last PeriodicAcoustic.Class65SecondJacobiForm
+Compiled or current 360/610; last PeriodicAcoustic.Class62AxialForceBound
+Compiled or current 380/610; last PeriodicAcoustic.Class62SharpenedSupport
+Compiled or current 400/610; last PeriodicAcoustic.PhysicalAxialPotentialLimitDrift
+Compiled or current 420/610; last PeriodicAcoustic.BlochClosedForm
+Compiled or current 440/610; last PeriodicAcoustic.FlatEigenEquivalence
+Compiled or current 460/610; last PeriodicAcoustic.Class38FiniteReferenceSigned
+Compiled or current 480/610; last PeriodicAcoustic.Class39ShellCompression
+Compiled or current 500/610; last PeriodicAcoustic.Class59TransverseRows
+Compiled or current 520/610; last PeriodicAcoustic.Class65GlobalSignedError
+Compiled or current 539/610; last PeriodicAcoustic.Class65SixInteriorAxial5
+Compiled or current 540/610; last PeriodicAcoustic.Class52DyadicIntervals
+Compiled or current 560/610; last PeriodicAcoustic.Class53FiniteGraphCore
+Compiled or current 580/610; last PeriodicAcoustic.Class63LiftStencil
+Compiled or current 600/610; last PeriodicAcoustic.Class63PresetReplay208
+Compiled or current 608/610; last PeriodicAcoustic.Class63PanelOneEarlyPivot3
+Compiled or current 609/610; last PeriodicAcoustic.Class63PanelOneEarlyPivot5
+Compiled or current 610/610; last PeriodicAcoustic.Class63PanelOneEarlyPivot6
+
+Final integrated build
+Dependency closures [('PeriodicAcoustic', 2823)]
+Compiled or current 20/2823; last PeriodicAcoustic.Class44TotalRankUnfold
+Compiled or current 40/2823; last PeriodicAcoustic.Class41VariationalChannelWidth
+Compiled or current 60/2823; last PeriodicAcoustic.TorusJacobian
+Compiled or current 80/2823; last PeriodicAcoustic.Class41MeshExtrema
+Compiled or current 100/2823; last PeriodicAcoustic.Class69ScalarFloquet
+Compiled or current 120/2823; last PeriodicAcoustic.R082FastCharacter
+Compiled or current 140/2823; last PeriodicAcoustic.AxialSlopeLimit
+Compiled or current 160/2823; last PeriodicAcoustic.Class197FlowHilbertSum
+Compiled or current 180/2823; last PeriodicAcoustic.Class20JointAxialLeftSymbol
+Compiled or current 200/2823; last PeriodicAcoustic.Class20StageLoss
+Compiled or current 220/2823; last PeriodicAcoustic.Class24PhaseLattice
+Compiled or current 240/2823; last PeriodicAcoustic.Class37LayeredPhaseBridge
+Compiled or current 260/2823; last PeriodicAcoustic.Class44LowEnergyRankMomentum
+Compiled or current 280/2823; last PeriodicAcoustic.Class53ResidualPairSquares
+Compiled or current 300/2823; last PeriodicAcoustic.Class70StripFourierDecay
+Compiled or current 320/2823; last PeriodicAcoustic.InclinedRealTangent
+Compiled or current 340/2823; last PeriodicAcoustic.OpticalMomentSeparation
+Compiled or current 360/2823; last PeriodicAcoustic.R068ClosedCoframePrimitive
+Compiled or current 380/2823; last PeriodicAcoustic.R068SmoothDualCoframe
+Compiled or current 400/2823; last PeriodicAcoustic.RationalCheckerArithmetic
+Compiled or current 420/2823; last PeriodicAcoustic.AngularTrapComparison
+Compiled or current 440/2823; last PeriodicAcoustic.Class20DyadicBootstrap
+Compiled or current 460/2823; last PeriodicAcoustic.Class24GaugeTiltNorm
+Compiled or current 480/2823; last PeriodicAcoustic.Class63GainDefectStrict
+Compiled or current 500/2823; last PeriodicAcoustic.Class43CrossingRank
+Compiled or current 520/2823; last PeriodicAcoustic.Class47SchurPhysicalRank
+Compiled or current 540/2823; last PeriodicAcoustic.DirectionEnergy
+Compiled or current 560/2823; last PeriodicAcoustic.NestedRationalIntervalSearch
+Compiled or current 580/2823; last PeriodicAcoustic.R068FloquetRealization
+Compiled or current 600/2823; last PeriodicAcoustic.R094Connection
+Compiled or current 620/2823; last PeriodicAcoustic.BoundaryCompactIndex
+Compiled or current 640/2823; last PeriodicAcoustic.Class52PositiveSquares
+Compiled or current 660/2823; last PeriodicAcoustic.Class52MeanZeroGraph
+Compiled or current 680/2823; last PeriodicAcoustic.ConstantTensor
+Compiled or current 700/2823; last PeriodicAcoustic.Class42WoundTranslation
+Compiled or current 720/2823; last PeriodicAcoustic.CutoffGeometry
+Compiled or current 740/2823; last PeriodicAcoustic.Class214CollisionConclusion
+Compiled or current 760/2823; last PeriodicAcoustic.Class52ExteriorDiagonal
+Compiled or current 780/2823; last PeriodicAcoustic.Class53ResidualSquareAssembly
+Compiled or current 800/2823; last PeriodicAcoustic.Class59HighComponentLower
+Compiled or current 820/2823; last PeriodicAcoustic.Class65MiddleSignedRows
+Compiled or current 840/2823; last PeriodicAcoustic.MassWeightedComplexSchurResidual
+Compiled or current 860/2823; last PeriodicAcoustic.R030MagneticMinusFibre
+Compiled or current 880/2823; last PeriodicAcoustic.RationalSchurPhysicalEffective
+Compiled or current 900/2823; last PeriodicAcoustic.Class53AlgebraicPositiveSquares
+Compiled or current 920/2823; last PeriodicAcoustic.Class49Resistance
+Compiled or current 940/2823; last PeriodicAcoustic.R053DirectionalNoKernel
+Compiled or current 960/2823; last PeriodicAcoustic.ResidualSemialgebraic
+Compiled or current 980/2823; last PeriodicAcoustic.ResolventSpectralShift
+Compiled or current 1000/2823; last PeriodicAcoustic.EtaBalancedRayReduction
+Compiled or current 1020/2823; last PeriodicAcoustic.Class191FixedFourierPanel
+Compiled or current 1040/2823; last PeriodicAcoustic.EtaRationalSchur
+Compiled or current 1060/2823; last PeriodicAcoustic.Class70GaugeRealRestriction
+Compiled or current 1080/2823; last PeriodicAcoustic.Class66ComplexGauge
+Compiled or current 1100/2823; last PeriodicAcoustic.Class42WoundRatePairing
+Compiled or current 1120/2823; last PeriodicAcoustic.Class70LayeredDisplacement
+Compiled or current 1140/2823; last PeriodicAcoustic.PassiveRankOneWindow
+Compiled or current 1160/2823; last PeriodicAcoustic.BlochWavepacket
+Compiled or current 1180/2823; last PeriodicAcoustic.CottonCoordinateBridge
+Compiled or current 1200/2823; last PeriodicAcoustic.EffectiveCoefficientRandomness
+Compiled or current 1220/2823; last PeriodicAcoustic.ParametricCollisionResultant
+Compiled or current 1240/2823; last PeriodicAcoustic.Class38HalfWeakInverse
+Compiled or current 1260/2823; last PeriodicAcoustic.Class37SmoothAxialCoupling
+Compiled or current 1280/2823; last PeriodicAcoustic.Class36PerturbationBudget
+Compiled or current 1300/2823; last PeriodicAcoustic.Class56LiteralHarmonics
+Compiled or current 1320/2823; last PeriodicAcoustic.Class59OuterTailReduction
+Compiled or current 1340/2823; last PeriodicAcoustic.Class37TransversePotential
+Compiled or current 1360/2823; last PeriodicAcoustic.Class47ProjectionRestriction
+Compiled or current 1380/2823; last PeriodicAcoustic.Class59RectangleTrialAction
+Compiled or current 1400/2823; last PeriodicAcoustic.Class62LowPlacementAction
+Compiled or current 1420/2823; last PeriodicAcoustic.Class62LiteralRows158To167
+Compiled or current 1440/2823; last PeriodicAcoustic.Class62LiteralRows327To336
+Compiled or current 1460/2823; last PeriodicAcoustic.Class62LiteralRows506To515
+Compiled or current 1480/2823; last PeriodicAcoustic.Class62PreliminaryLiteralRows331To344
+Compiled or current 1500/2823; last PeriodicAcoustic.Class63LiftFiniteEntries
+Compiled or current 1520/2823; last PeriodicAcoustic.Class65CenteredTrace
+Compiled or current 1540/2823; last PeriodicAcoustic.Class65MiddleIntegerRho
+Compiled or current 1560/2823; last PeriodicAcoustic.Class62PreliminaryLiteralRows118To127
+Compiled or current 1580/2823; last PeriodicAcoustic.Class62PreliminaryLiteralRows345To354
+Compiled or current 1600/2823; last PeriodicAcoustic.Class62PreliminaryLiteralRows54To63
+Compiled or current 1620/2823; last PeriodicAcoustic.Class62PreliminaryVerifiedAxial4
+Compiled or current 1640/2823; last PeriodicAcoustic.Class201ScalarIncrementGap
+Compiled or current 1660/2823; last PeriodicAcoustic.Class97ReflectionDenominators
+Compiled or current 1680/2823; last PeriodicAcoustic.ShearFiniteWindows
+Compiled or current 1700/2823; last PeriodicAcoustic.Class39OpticalSplit
+Compiled or current 1720/2823; last PeriodicAcoustic.Class38LayeredShellSandwich
+Compiled or current 1740/2823; last PeriodicAcoustic.Class44TotalRankCount
+Compiled or current 1760/2823; last PeriodicAcoustic.AxialLimitNearCollision
+Compiled or current 1780/2823; last PeriodicAcoustic.EtaExceptionModelCode
+Compiled or current 1800/2823; last PeriodicAcoustic.EtaLiteralComputableChecker
+Compiled or current 1820/2823; last PeriodicAcoustic.Class540LiteralExamples
+Compiled or current 1840/2823; last PeriodicAcoustic.UniformAxialLimitNearCollision
+Compiled or current 1860/2823; last PeriodicAcoustic.Class201CompactMixedPanel
+Compiled or current 1880/2823; last PeriodicAcoustic.WholeSpaceDirectIntegral
+Compiled or current 1900/2823; last PeriodicAcoustic.FlatEigenEquivalence
+Compiled or current 1920/2823; last PeriodicAcoustic.Class97GraphMarkProfiles
+Compiled or current 1940/2823; last PeriodicAcoustic.Class38ConstantPhasePanel
+Compiled or current 1960/2823; last PeriodicAcoustic.Class39FiniteAxialTruncation
+Compiled or current 1980/2823; last PeriodicAcoustic.Class37LayeredThinBandAdapter
+Compiled or current 2000/2823; last PeriodicAcoustic.Class47AxialBoundaryTrace
+Compiled or current 2020/2823; last PeriodicAcoustic.Class39OmittedPerturbation
+Compiled or current 2040/2823; last PeriodicAcoustic.Class40ClosedSlopeChartPotential
+Compiled or current 2060/2823; last PeriodicAcoustic.Class42VaryingPreparedHighEnergy
+Compiled or current 2080/2823; last PeriodicAcoustic.Class44AxialRowAverage
+Compiled or current 2100/2823; last PeriodicAcoustic.Class42LayeredSlowPhaseAvoidance
+Compiled or current 2120/2823; last PeriodicAcoustic.Class44PhysicalShellBlockAverage
+Compiled or current 2140/2823; last PeriodicAcoustic.Class45TiltedShellHopNorm
+Compiled or current 2160/2823; last PeriodicAcoustic.Class59PhysicalSignedPair
+Compiled or current 2180/2823; last PeriodicAcoustic.Class53RetainedSpectralCount
+Compiled or current 2200/2823; last PeriodicAcoustic.Class56ReferenceCrossing
+Compiled or current 2220/2823; last PeriodicAcoustic.Class62PhysicalSignedLower
+Compiled or current 2240/2823; last PeriodicAcoustic.Class60CentralSupport
+Compiled or current 2260/2823; last PeriodicAcoustic.Class62GlobalHighKernel
+Compiled or current 2280/2823; last PeriodicAcoustic.Class63PresetFirstPivot
+Compiled or current 2300/2823; last PeriodicAcoustic.Class63CorePreconditioning
+Compiled or current 2320/2823; last PeriodicAcoustic.Class63FiniteCoreNormalization
+Compiled or current 2340/2823; last PeriodicAcoustic.Class63RowCorePreconditioning
+Compiled or current 2360/2823; last PeriodicAcoustic.Class63RowFiniteGain
+Compiled or current 2380/2823; last PeriodicAcoustic.Class65FiniteSignedIntegrals
+Compiled or current 2400/2823; last PeriodicAcoustic.Class65InteriorFastHighRows
+Compiled or current 2420/2823; last PeriodicAcoustic.Class71OpticalAxialSupply
+Compiled or current 2440/2823; last PeriodicAcoustic.Class66MatchedHighEnergy
+Compiled or current 2460/2823; last PeriodicAcoustic.Class69WeightedPhysicalExclusion
+Compiled or current 2480/2823; last PeriodicAcoustic.Class69WeightedReferenceConverse
+Compiled or current 2500/2823; last PeriodicAcoustic.Class71OpticalSupplyTransfer
+Compiled or current 2520/2823; last PeriodicAcoustic.R158OppositePhase
+Compiled or current 2540/2823; last PeriodicAcoustic.Class37FiniteDegreeClosedSlope
+Compiled or current 2560/2823; last PeriodicAcoustic.Class62PreliminaryProgramResponse
+Compiled or current 2580/2823; last PeriodicAcoustic.Class63InteriorColumnRecord208
+Compiled or current 2600/2823; last PeriodicAcoustic.Class65InteriorIntegerHighRows
+OUTPUT PeriodicAcoustic.Class63PanelOneRecordedPrefix12: /workspace/scratch/e83ff757c10d/runner/module-logs/PeriodicAcoustic.Class63PanelOneRecordedPrefix12.log
+Compiled or current 2620/2823; last PeriodicAcoustic.Class65SixInteriorAxial7
+Compiled or current 2640/2823; last PeriodicAcoustic.ResidualPhysicalCutoff
+Compiled or current 2660/2823; last PeriodicAcoustic.Class40ZeroSlopeHighEnergy
+Compiled or current 2680/2823; last PeriodicAcoustic.Class39PeriodBreakingNoFlat
+Compiled or current 2700/2823; last PeriodicAcoustic.Class44ProductOmission
+Compiled or current 2720/2823; last PeriodicAcoustic.Class42WoundAllEnergyTransfer
+Compiled or current 2740/2823; last PeriodicAcoustic.Class44OmittedRowSnapshots
+Compiled or current 2760/2823; last PeriodicAcoustic.Class45FastOpticalProfiles
+Compiled or current 2780/2823; last PeriodicAcoustic.Class42RationalClosedChart
+Compiled or current 2800/2823; last PeriodicAcoustic.Class42LayeredCoupledNoFlat
+Compiled or current 2820/2823; last PeriodicAcoustic.Class65MiddleInertiaReduction
+Compiled or current 2823/2823; last PeriodicAcoustic

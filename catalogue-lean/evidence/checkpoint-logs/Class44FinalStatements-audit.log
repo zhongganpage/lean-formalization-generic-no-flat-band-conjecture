@@ -1,0 +1,112 @@
+@PeriodicAcoustic.Class44.eventually_class44_noFlatOn_univ : ∀ {ι : Type u_1} (l : Filter ι)
+  (d B F a₁ : UnitAddCircle → ℝ) (hd : ContDiff ℝ ↑⊤ fun x => d ↑x),
+  (ContDiff ℝ ↑⊤ fun x => B ↑x) →
+    (ContDiff ℝ ↑⊤ fun x => F ↑x) →
+      (ContDiff ℝ ↑⊤ fun x => a₁ ↑x) →
+        ∀ (hdpos : ∀ (x : UnitAddCircle), 0 < d x),
+          (∀ (x : UnitAddCircle), 0 < B x) →
+            (∀ (x : UnitAddCircle), 0 < F x) →
+              (∀ (x : UnitAddCircle), 0 < a₁ x) →
+                ∀ (a₀ : ℝ → ℝ),
+                  ContDiff ℝ (↑⊤) a₀ →
+                    Function.Periodic a₀ 1 →
+                      (∀ (t : ℝ), 0 < a₀ t) →
+                        ∀ (ρ : ι → PeriodicAcoustic.Cell → ℝ),
+                          (∀ (i : ι), PeriodicAcoustic.SmoothPeriodicScalar fun x => ↑(ρ i x)) →
+                            ∀ {a M : ℝ},
+                              0 < a →
+                                0 ≤ M →
+                                  (∀ (i : ι) (x : PeriodicAcoustic.Cell),
+                                      a ≤ ((fun y => a₁ (y 2)) * PeriodicAcoustic.axialProfile a₀ + ρ i) x) →
+                                    (∀ (i : ι),
+                                        ∀ ℓ ≤ 4,
+                                          ∀ k ≤ 3,
+                                            ∀ (x : PeriodicAcoustic.Cell),
+                                              |PeriodicAcoustic.Class44.firstOpticalMixedDerivative (ρ i) ℓ k x| ≤ M) →
+                                      (have C := PeriodicAcoustic.Class44.firstTransverseOpticalChart d hd hdpos;
+                                        ∀ (ℓ : Fin 2) (k : Fin 3) (h : ℤ),
+                                          TendstoUniformly
+                                            (fun i p =>
+                                              PeriodicAcoustic.Class44.firstOpticalMixedMode C (ρ i) (↑ℓ) (↑k) h p)
+                                            0 l) →
+                                        ∃ ε > 0,
+                                          ∀ᶠ (i : ι) in l,
+                                            ∀ (p : PeriodicAcoustic.Cell → ℝ),
+                                              (PeriodicAcoustic.SmoothPeriodicScalar fun x => ↑(p x)) →
+                                                PeriodicAcoustic.Class39.AxialDerivativesBounded 4 ε p →
+                                                  PeriodicAcoustic.NoFlatOn
+                                                    (PeriodicAcoustic.Class43.stationaryField
+                                                      ((fun y => a₁ (y 2)) * PeriodicAcoustic.axialProfile a₀ + ρ i + p)
+                                                      (PeriodicAcoustic.Class44.productTransverseMatrix d B F) 0)
+                                                    Set.univ
+'PeriodicAcoustic.Class44.eventually_class44_noFlatOn_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PeriodicAcoustic.Class44.exists_class44_cartesian_noFlatOn_univ : ∀ (d B F a₀ a₁ : UnitAddCircle → ℝ),
+  (ContDiff ℝ ↑⊤ fun x => d ↑x) →
+    (ContDiff ℝ ↑⊤ fun x => B ↑x) →
+      (ContDiff ℝ ↑⊤ fun x => F ↑x) →
+        (ContDiff ℝ ↑⊤ fun x => a₀ ↑x) →
+          (ContDiff ℝ ↑⊤ fun x => a₁ ↑x) →
+            (∀ (x : UnitAddCircle), 0 < d x) →
+              (∀ (x : UnitAddCircle), 0 < B x) →
+                (∀ (x : UnitAddCircle), 0 < F x) →
+                  (∀ (x : UnitAddCircle), 0 < a₀ x) →
+                    (∀ (x : UnitAddCircle), 0 < a₁ x) →
+                      ∀ (β : UnitAddTorus (Fin 4) → ℝ),
+                        ContDiff ℝ (↑⊤) (β ∘ PeriodicAcoustic.Class41.fastTorusProjection) →
+                          (∀ (x : PeriodicAcoustic.Cell),
+                              ∫ (u : UnitAddCircle), β (PeriodicAcoustic.Class41.fastCirclePoint x u) = 0) →
+                            ∀ {a : ℝ},
+                              0 < a →
+                                (∀ᶠ (N : ℕ) in Filter.atTop,
+                                    ∀ (x : PeriodicAcoustic.Cell),
+                                      a ≤
+                                        a₀ (x 0) * a₁ (x 2) +
+                                          β (PeriodicAcoustic.Class41.fastCirclePoint x (N • x 1))) →
+                                  ∃ ε > 0,
+                                    ∃ N₀,
+                                      ∀ N ≥ N₀,
+                                        ∀ (p : PeriodicAcoustic.Cell → ℝ),
+                                          (PeriodicAcoustic.SmoothPeriodicScalar fun x => ↑(p x)) →
+                                            PeriodicAcoustic.Class39.AxialDerivativesBounded 4 ε p →
+                                              PeriodicAcoustic.NoFlatOn
+                                                (PeriodicAcoustic.Class44.productTransverseWindingField d B F a₀ a₁ β N
+                                                  p)
+                                                Set.univ
+'PeriodicAcoustic.Class44.exists_class44_cartesian_noFlatOn_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PeriodicAcoustic.Class44.eventually_class44_cartesian_noFlatOn_univ : ∀ (d B F a₀ a₁ : UnitAddCircle → ℝ),
+  (ContDiff ℝ ↑⊤ fun x => d ↑x) →
+    (ContDiff ℝ ↑⊤ fun x => B ↑x) →
+      (ContDiff ℝ ↑⊤ fun x => F ↑x) →
+        (ContDiff ℝ ↑⊤ fun x => a₀ ↑x) →
+          (ContDiff ℝ ↑⊤ fun x => a₁ ↑x) →
+            (∀ (x : UnitAddCircle), 0 < d x) →
+              (∀ (x : UnitAddCircle), 0 < B x) →
+                (∀ (x : UnitAddCircle), 0 < F x) →
+                  (∀ (x : UnitAddCircle), 0 < a₀ x) →
+                    (∀ (x : UnitAddCircle), 0 < a₁ x) →
+                      ∀ (β : UnitAddTorus (Fin 4) → ℝ),
+                        ContDiff ℝ (↑⊤) (β ∘ PeriodicAcoustic.Class41.fastTorusProjection) →
+                          (∀ (x : PeriodicAcoustic.Cell),
+                              ∫ (u : UnitAddCircle), β (PeriodicAcoustic.Class41.fastCirclePoint x u) = 0) →
+                            ∀ {a : ℝ},
+                              0 < a →
+                                (∀ᶠ (N : ℕ) in Filter.atTop,
+                                    ∀ (x : PeriodicAcoustic.Cell),
+                                      a ≤
+                                        a₀ (x 0) * a₁ (x 2) +
+                                          β (PeriodicAcoustic.Class41.fastCirclePoint x (N • x 1))) →
+                                  ∃ N₀,
+                                    ∀ N ≥ N₀,
+                                      PeriodicAcoustic.NoFlatOn
+                                        (PeriodicAcoustic.Class44.productTransverseWindingField d B F a₀ a₁ β N 0)
+                                        Set.univ
+'PeriodicAcoustic.Class44.eventually_class44_cartesian_noFlatOn_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PeriodicAcoustic.Class44.eventually_productExampleField_noFlatOn_univ : ∃ N₀,
+  ∀ N ≥ N₀, PeriodicAcoustic.NoFlatOn (PeriodicAcoustic.Class44.productExampleField N) Set.univ
+'PeriodicAcoustic.Class44.eventually_productExampleField_noFlatOn_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,11 @@
+name = "periodicAcoustic"
+version = "0.1.0"
+defaultTargets = ["PeriodicAcoustic"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "661ab0bdd38137bee88d60f44a8dd9ff1978a9c9"
+
+[[lean_lib]]
+name = "PeriodicAcoustic"

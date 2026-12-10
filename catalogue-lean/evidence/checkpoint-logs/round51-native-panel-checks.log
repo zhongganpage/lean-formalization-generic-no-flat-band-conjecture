@@ -1,0 +1,20 @@
+row 3 replayed lower=false, result { size := 258, negatives := 1, minAbsTicks := some 72686343649478964679517 }, pass true, elapsed 15880ms
+row 3 replayed lower=true, result { size := 258, negatives := 1, minAbsTicks := some 2091547532117515911091 }, pass true, elapsed 55608ms
+row 4 lower=false: { size := 298, negatives := 2, minAbsTicks := some 329455157386318975717749 }, pass true, elapsed 27565ms
+row 4 lower=true: { size := 298, negatives := 2, minAbsTicks := some 711121328661141945071729 }, pass true, elapsed 72469ms
+row 5 lower=false: { size := 298, negatives := 3, minAbsTicks := some 20736849323951180386432 }, pass true, elapsed 17673ms
+row 5 lower=true: { size := 298, negatives := 3, minAbsTicks := some 22342546731430012872151 }, pass true, elapsed 74147ms
+row 7 lower=false: { size := 338, negatives := 4, minAbsTicks := some 8555216853565501361673 }, pass true, elapsed 26909ms
+row 7 lower=true: { size := 338, negatives := 4, minAbsTicks := some 20885724334164610899042 }, pass true, elapsed 89334ms
+row 6 lower=false: { size := 376, negatives := 2, minAbsTicks := some 661542338427955895747304 }, pass true, elapsed 41656ms
+row 6 lower=true: { size := 376, negatives := 2, minAbsTicks := some 391039075319965782647482 }, pass true, elapsed 126497ms
+row 10 lower=false: { size := 378, negatives := 7, minAbsTicks := some 14341654064750153059134 }, pass true, elapsed 35378ms
+row 10 lower=true: { size := 378, negatives := 7, minAbsTicks := some 194807222972607244773173 }, pass true, elapsed 129737ms
+row 9 lower=false: { size := 387, negatives := 5, minAbsTicks := some 18579101391082861209499 }, pass true, elapsed 69855ms
+row 9 lower=true: { size := 387, negatives := 5, minAbsTicks := some 11943032702630053109556 }, pass true, elapsed 168263ms
+row 8 lower=false: { size := 412, negatives := 4, minAbsTicks := some 328480861440074425118459 }, pass true, elapsed 59416ms
+row 8 lower=true: { size := 412, negatives := 4, minAbsTicks := some 273235466271240453534455 }, pass true, elapsed 137681ms
+row 11 lower=false: { size := 464, negatives := 7, minAbsTicks := some 296958312819653541067822 }, pass true, elapsed 115286ms
+row 11 lower=true: { size := 464, negatives := 7, minAbsTicks := some 102924728919758997818966 }, pass true, elapsed 224722ms
+row 2 lower=false: { size := 576, negatives := 1, minAbsTicks := some 57285002981539898572841 }, pass true, elapsed 127184ms
+row 2 lower=true: { size := 576, negatives := 1, minAbsTicks := some 207281490996081144553720 }, pass true, elapsed 379157ms

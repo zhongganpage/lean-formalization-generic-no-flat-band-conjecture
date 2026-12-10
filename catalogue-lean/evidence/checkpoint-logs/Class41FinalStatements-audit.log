@@ -1,0 +1,69 @@
+PeriodicAcoustic.Class41.exists_class41_noFlatOn_univ : ∀ (a₀ a₁ B F : UnitAddCircle → ℝ),
+  (ContDiff ℝ ↑⊤ fun z => a₀ ↑z) →
+    (ContDiff ℝ ↑⊤ fun z => a₁ ↑z) →
+      (ContDiff ℝ ↑⊤ fun z => B ↑z) →
+        (ContDiff ℝ ↑⊤ fun z => F ↑z) →
+          (∀ (z : UnitAddCircle), 0 < a₀ z) →
+            (∀ (z : UnitAddCircle), 0 < a₁ z) →
+              (∀ (z : UnitAddCircle), 0 < B z) →
+                (∀ (z : UnitAddCircle), 0 < F z) →
+                  ∀ (β : UnitAddTorus (Fin 4) → ℝ),
+                    ContDiff ℝ (↑⊤) (β ∘ PeriodicAcoustic.Class41.fastTorusProjection) →
+                      (∀ (x : PeriodicAcoustic.Cell),
+                          ∫ (u : UnitAddCircle), β (PeriodicAcoustic.Class41.fastCirclePoint x u) = 0) →
+                        ∀ {amin : ℝ},
+                          0 < amin →
+                            (∀ᶠ (N : ℕ) in Filter.atTop,
+                                ∀ (x : PeriodicAcoustic.Cell),
+                                  amin ≤
+                                    a₀ (x 0) * a₁ (x 2) + β (PeriodicAcoustic.Class41.fastCirclePoint x (N • x 1))) →
+                              ∃ ε > 0,
+                                ∃ N₀,
+                                  ∀ N ≥ N₀,
+                                    ∀ (p : PeriodicAcoustic.Cell → ℝ),
+                                      (PeriodicAcoustic.SmoothPeriodicScalar fun x => ↑(p x)) →
+                                        PeriodicAcoustic.Class39.AxialDerivativesBounded 4 ε p →
+                                          PeriodicAcoustic.NoFlatOn
+                                            (PeriodicAcoustic.Class41.layeredWindingField a₀ a₁ B F β N p) Set.univ
+'PeriodicAcoustic.Class41.exists_class41_noFlatOn_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PeriodicAcoustic.Class41.eventually_class41_noFlatOn_univ : ∀ (a₀ a₁ B F : UnitAddCircle → ℝ),
+  (ContDiff ℝ ↑⊤ fun z => a₀ ↑z) →
+    (ContDiff ℝ ↑⊤ fun z => a₁ ↑z) →
+      (ContDiff ℝ ↑⊤ fun z => B ↑z) →
+        (ContDiff ℝ ↑⊤ fun z => F ↑z) →
+          (∀ (z : UnitAddCircle), 0 < a₀ z) →
+            (∀ (z : UnitAddCircle), 0 < a₁ z) →
+              (∀ (z : UnitAddCircle), 0 < B z) →
+                (∀ (z : UnitAddCircle), 0 < F z) →
+                  ∀ (β : UnitAddTorus (Fin 4) → ℝ),
+                    ContDiff ℝ (↑⊤) (β ∘ PeriodicAcoustic.Class41.fastTorusProjection) →
+                      (∀ (x : PeriodicAcoustic.Cell),
+                          ∫ (u : UnitAddCircle), β (PeriodicAcoustic.Class41.fastCirclePoint x u) = 0) →
+                        ∀ {amin : ℝ},
+                          0 < amin →
+                            (∀ᶠ (N : ℕ) in Filter.atTop,
+                                ∀ (x : PeriodicAcoustic.Cell),
+                                  amin ≤
+                                    a₀ (x 0) * a₁ (x 2) + β (PeriodicAcoustic.Class41.fastCirclePoint x (N • x 1))) →
+                              ∃ N₀,
+                                ∀ N ≥ N₀,
+                                  PeriodicAcoustic.NoFlatOn
+                                    (PeriodicAcoustic.Class41.layeredWindingField a₀ a₁ B F β N 0) Set.univ
+'PeriodicAcoustic.Class41.eventually_class41_noFlatOn_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+PeriodicAcoustic.Class41.exists_layeredExample_noFlatOn_univ : ∃ ε > 0,
+  ε ≤ 7 / 6 ∧
+    ∃ N₀,
+      ∀ N ≥ N₀,
+        PeriodicAcoustic.NoFlatOn (PeriodicAcoustic.Class41.layeredExampleField N) Set.univ ∧
+          ∀ a ∈ Set.Ioc 0 ε,
+            PeriodicAcoustic.NoFlatOn (PeriodicAcoustic.Class41.layeredExampleSlowField N a) Set.univ ∧
+              PeriodicAcoustic.RealElliptic (PeriodicAcoustic.Class41.layeredExampleSlowField N a) 1 ∧
+                ∀ (v : PeriodicAcoustic.Cell),
+                  v 0 = 0 →
+                    (∀ (x : PeriodicAcoustic.Cell),
+                        PeriodicAcoustic.Class41.layeredExampleSlowField N a (x + v) =
+                          PeriodicAcoustic.Class41.layeredExampleSlowField N a x) →
+                      v = 0
+'PeriodicAcoustic.Class41.exists_layeredExample_noFlatOn_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
