@@ -29,5 +29,5 @@ Some links in these notes refer to working papers and research files outside thi
 
 The [entry-to-class correspondence](catalogue-lean/README.md#entry-to-class-correspondence) links all 75 completed entries to their catalogue statements and verified Lean declarations. The standalone package is in [`catalogue-lean/acoustic-lean`](catalogue-lean/acoustic-lean/).
 
-**75 of 749 catalogue entries (10.01%)** are fully lean formalized. The pinned Lean build checked 2,823 modules. The audit checked 11,663 declarations and 18 runtime fixtures.
+The 577 classes are divided into 749 entries and 75 of the entries (about 10%) are fully lean formalized. The pinned Lean build checked 2,823 modules. The audit checked 11,663 declarations and 18 runtime fixtures.
 
