@@ -25,6 +25,10 @@ The manuscript *Generic absence of flat bands under a one-entry perturbation* al
 
 Some links in these notes refer to working papers and research files outside this repository.
 
+## Catalogue formalization
+
+The verified Round 84 checkpoint covers **75 of 749 catalogue entries (10.01%)** and completes the **75-entry milestone (100%)**. The pinned Lean build checked 2,823 modules. The audit checked 11,663 declarations and 18 runtime fixtures.
+
 ## Proof of genericity
 
 Write $F_N$ for the set of coefficients with a flat energy in $[-N,N]$. For a fixed phase, the shifted coercive form depends continuously on the coefficient in operator norm. Its inverse gives a norm-continuous compact resolvent, so the graph of fibre eigenvalues is closed. Intersecting the graphs over every phase gives the graph of flat energies. Projection onto coefficient space preserves closedness after restricting energy to the compact interval $[-N,N]$. Thus the no-flat locus is $\bigcap_{N\geq1}F_N^c$.
