@@ -18,14 +18,15 @@ These results are verified in Lean by [`generic_noFlat_Linfty`](FlatBands/Generi
 
 The manuscript *Generic absence of flat bands under a one-entry perturbation* also proves the finite-Fourier conclusion. When the entries of $A$ are trigonometric polynomials with frequencies in a prescribed finite set, the tensors with no flat energy form a dense $G_\delta$ of full Lebesgue measure in the uniformly elliptic part of that coefficient space. This holds with free mean and with the mean fixed to any positive definite matrix. Lebesgue measure is taken in the independent real Fourier coefficients that can vary. The manuscript also covers the singleton class $a=b$ in the ellipticity-box assertion.
 
-## Research notes
+## Research notes and partial results lean formalization
+
+We also append partial results from the multi-round vibe mathing and their lean formalizations
 
 - [Proof strategy guide](NO_FLAT_BAND_PROOF_CLUSTERS.md) groups 577 numbered classes into 16 strategies and explains when to use each one.
 - [Class ledger](NO_FLAT_BAND_CLASSES.md) records the detailed arguments, including conditional results and open cases. The ledger is large. [Open or download the raw Markdown](NO_FLAT_BAND_CLASSES.md?raw=1) if GitHub omits the formatted preview.
 
-Some links in these notes refer to working papers and research files outside this repository.
 
-## Catalogue formalization
+### Catalogue formalization
 
 The [entry-to-class correspondence](catalogue-lean/README.md#entry-to-class-correspondence) links all 75 completed entries to their catalogue statements and verified Lean declarations. The standalone package is in [`catalogue-lean/acoustic-lean`](catalogue-lean/acoustic-lean/).
 
