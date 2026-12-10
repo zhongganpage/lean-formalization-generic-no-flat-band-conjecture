@@ -29,24 +29,5 @@ Some links in these notes refer to working papers and research files outside thi
 
 The [entry-to-class correspondence](catalogue-lean/README.md#entry-to-class-correspondence) links all 75 completed entries to their catalogue statements and verified Lean declarations. The standalone package is in [`catalogue-lean/acoustic-lean`](catalogue-lean/acoustic-lean/).
 
-The verified Round 84 checkpoint covers **75 of 749 catalogue entries (10.01%)** and completes the **75-entry milestone (100%)**. The pinned Lean build checked 2,823 modules. The audit checked 11,663 declarations and 18 runtime fixtures.
+The verified Round 84 checkpoint covers **75 of 749 catalogue entries (10.01%)**. The pinned Lean build checked 2,823 modules. The audit checked 11,663 declarations and 18 runtime fixtures.
 
-## Proof of genericity
-
-Write $F_N$ for the set of coefficients with a flat energy in $[-N,N]$. For a fixed phase, the shifted coercive form depends continuously on the coefficient in operator norm. Its inverse gives a norm-continuous compact resolvent, so the graph of fibre eigenvalues is closed. Intersecting the graphs over every phase gives the graph of flat energies. Projection onto coefficient space preserves closedness after restricting energy to the compact interval $[-N,N]$. Thus the no-flat locus is $\bigcap_{N\geq1}F_N^c$.
-
-For density, the identity-shift result leaves at most countably many exceptional $s$ on each admissible line $A+sI$. This yields nonexceptional positive shifts arbitrarily close to zero. Inside a closed box, $(1-t)A+taI$ satisfies the lower bound and leaves room $t(b-a)$ below the upper bound. A smaller positive nonexceptional shift therefore stays in the box.
-
-The periodic $C^m$ model uses continuous entries on the torus whose Euclidean lifts are $C^m$. Its topology controls the uniform norm of each entry and of every derivative through order $m$ on the compact unit cube. For density in this topology, the change in the $C^m$ norm under a constant shift is just the size of the shift. The genericity proofs are in [FlatBands/Genericity](FlatBands/Genericity).
-
-## Reproduce the verification
-
-The project pins Lean `4.34.0-rc2` and mathlib commit `661ab0bdd38137bee88d60f44a8dd9ff1978a9c9`. In this directory run
-
-```sh
-lake exe cache get
-lake build
-lake env lean Audit.lean
-```
-
-The six `#print axioms` commands in `Audit.lean` each report `propext`, `Classical.choice`, and `Quot.sound`. The original archive pinned Lean `4.33.1`. Its 30 original source files were independently compiled unchanged with the toolchain above. This edition retains the 29 original files under `FlatBands/` byte-for-byte, adds the coefficient-space proofs, and updates the root import and dependency pins.
