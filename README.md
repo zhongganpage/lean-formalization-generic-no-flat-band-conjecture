@@ -26,7 +26,7 @@ We also append partial results from the multi-round vibe mathing and their lean 
 - [Class ledger](NO_FLAT_BAND_CLASSES.md) records the detailed arguments, including conditional results and open cases. The ledger is large. [Open or download the raw Markdown](NO_FLAT_BAND_CLASSES.md?raw=1) if GitHub omits the formatted preview.
 
 
-### Catalogue formalization
+### Lean formalization progress of the partial results
 
 The [entry-to-class correspondence](catalogue-lean/README.md#entry-to-class-correspondence) links all 75 completed entries to their catalogue statements and verified Lean declarations. The standalone package is in [`catalogue-lean/acoustic-lean`](catalogue-lean/acoustic-lean/).
 
